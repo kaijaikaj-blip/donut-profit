@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "donutprofit",
+  "version": "0.5.0",
+  "name": "Donut Profit",
+  "description": "Read-only DonutSMP economy analysis.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.donutprofit.DonutProfitClient"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
